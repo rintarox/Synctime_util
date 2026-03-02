@@ -5,6 +5,7 @@ Small c-program to get NTP time variables by means of libntpq.a and libntp.a
 
 Manual building of utilities and static libraries:
 
+0. git submodule init && git submodule update
 1. ./bootstrap      - preparation of configure enviroment
 2. ./configure      - autoconfiguration for current system.
 
